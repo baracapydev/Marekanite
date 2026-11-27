@@ -3,15 +3,13 @@
 
 Marekanite is an independent, open-source Markdown editor and personal knowledge management project inspired by the philosophy and experience of Obsidian.
 
-Named after the idea of transparent obsidian stone, Marekanite represents a simple belief: your knowledge should be yours, your tools should be transparent, and your data should never be trapped behind closed doors.
-
 ### Why Marekanite?
 
 I genuinely love Obsidian and appreciate what it has brought to personal knowledge management.
 
 However, one thing I wanted was a similar experience built around a fully open-source codebase.
 
-When software becomes an important part of how we store our thoughts, personal information, research, and knowledge, I believe its implementation should be open to inspection.
+I ran into friction in enterprise environments where closed-source software is harder to approve and audit. And when software becomes an important part of how we store our thoughts, personal information, research, and knowledge, I believe its implementation should be open to inspection.
 
 Security and privacy should not depend solely on trust. Developers and users should have the opportunity to examine the code, understand how their data is handled, identify potential vulnerabilities, and contribute improvements.
 
